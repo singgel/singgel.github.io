@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:51:58.801132+00:00",
+  "updated_at": "2026-12-01T02:34:44.323485+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13959
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 26061
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,30 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "published_at": "2026-11-30T08:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -614,14 +638,6 @@
           "kind": "news"
         },
         {
-          "title": "How iFood scales coding agents across 15,000 repositories",
-          "url": "https://openai.com/business/customer-stories/ifood",
-          "published_at": "2026-11-24T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
           "title": "Clay helps sales teams win with Codex and ChatGPT",
           "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
           "published_at": "2026-11-24T00:00:00+00:00",
@@ -630,32 +646,16 @@
           "kind": "news"
         },
         {
-          "title": "OpenAI and Cisco introduce Shirudo",
-          "url": "https://openai.com/index/introducing-shirudo",
-          "published_at": "2026-11-23T21:20:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Connected intelligence for in-house legal",
-          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-          "published_at": "2026-11-23T08:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Richpanel helps companies automate 50% of support in 30 days",
-          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "published_at": "2026-11-23T08:00:00+00:00",
+          "title": "How iFood scales coding agents across 15,000 repositories",
+          "url": "https://openai.com/business/customer-stories/ifood",
+          "published_at": "2026-11-24T00:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -664,6 +664,22 @@
       "kind": "news",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "items": [
+        {
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
+        {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "published_at": "2026-11-30T15:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
         {
           "title": "How Gemini is changing the game for Golden State's organization and fans.",
           "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -711,26 +727,10 @@
           "source": "Google AI",
           "source_id": "google",
           "kind": "news"
-        },
-        {
-          "title": "New Ask Maps features to help with holiday travel and prep",
-          "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-          "published_at": "2026-11-16T14:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
-        },
-        {
-          "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-          "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-          "published_at": "2026-11-12T18:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -814,6 +814,38 @@
       "kind": "tools",
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
+        {
+          "title": "rust-v0.173.0-alpha.4.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1",
+          "published_at": "2026-12-01T01:51:10+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.174.0-alpha.11",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+          "published_at": "2026-12-01T01:27:01+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "rust-v0.174.0-alpha.12",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+          "published_at": "2026-12-01T00:32:26+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.174.0-alpha.10",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+          "published_at": "2026-11-30T23:07:37+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
         {
           "title": "0.174.0-alpha.9",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
@@ -845,42 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.174.0-alpha.5",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
-          "published_at": "2026-11-25T01:23:23+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.174.0-alpha.4",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
-          "published_at": "2026-11-24T23:06:32+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.174.0-alpha.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
-          "published_at": "2026-11-24T20:18:38+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.174.0-alpha.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
-          "published_at": "2026-11-24T16:21:51+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,14 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code CLI 2.9.0-canary.20261201020234-dae55c9",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.9.0-canary.20261201020234-dae55c9",
+          "published_at": "2026-12-01T02:18:52+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code Desktop 1.6.0-canary.20261130105144-1bf92ea",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261130105144-1bf92ea",
@@ -944,18 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.6.0-canary.20261127101058-da8bdbb",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.6.0-canary.20261127101058-da8bdbb",
-          "published_at": "2026-11-27T10:22:31+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,14 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.333",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "published_at": "2026-11-30T22:30:49+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.332",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -1019,18 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.325",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-          "published_at": "2026-11-13T20:40:01+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-11-30T11:51:58.801132+00:00",
-      "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+      "checked_at": "2026-12-01T02:34:44.323485+00:00",
+      "last_success_at": "2026-12-01T02:34:44.323485+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-11-30T11:51:58.801132+00:00",
+    "checked_at": "2026-12-01T02:34:44.323485+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-11-30T11:51:58.801132+00:00",
-    "last_success_at": "2026-11-30T11:51:58.801132+00:00",
+    "checked_at": "2026-12-01T02:34:44.323485+00:00",
+    "last_success_at": "2026-12-01T02:34:44.323485+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
