@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:53:55.392056+00:00",
+  "updated_at": "2026-12-05T19:23:03.725683+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13959
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 9279
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,14 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "published_at": "2026-12-05T09:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "Expanding AI access for California’s public servants",
           "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -644,18 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "published_at": "2026-12-02T08:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -814,6 +814,38 @@
       "kind": "tools",
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
+        {
+          "title": "0.176.0-alpha.20",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+          "published_at": "2026-12-05T17:39:46+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.176.0-alpha.19",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+          "published_at": "2026-12-05T17:13:05+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.176.0-alpha.18",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+          "published_at": "2026-12-05T14:34:07+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.176.0-alpha.17",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+          "published_at": "2026-12-05T12:18:34+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
         {
           "title": "0.176.0-alpha.16",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
@@ -845,42 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.12",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
-          "published_at": "2026-12-04T23:01:20+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.11",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
-          "published_at": "2026-12-04T21:37:37+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.10",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
-          "published_at": "2026-12-04T19:56:18+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.9",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
-          "published_at": "2026-12-04T18:16:55+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -954,8 +954,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-05T10:53:55.392056+00:00",
-      "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+      "checked_at": "2026-12-05T19:23:03.725683+00:00",
+      "last_success_at": "2026-12-05T19:23:03.725683+00:00",
       "status": "ok"
     }
   ],
@@ -1047,10 +1047,10 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-05T10:53:55.392056+00:00",
+    "checked_at": "2026-12-05T19:23:03.725683+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
-    "error": "HTTPError"
+    "error": "ValueError"
   },
   "benchmark": {
     "id": "benchmark",
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-05T10:53:55.392056+00:00",
-    "last_success_at": "2026-12-05T10:53:55.392056+00:00",
+    "checked_at": "2026-12-05T19:23:03.725683+00:00",
+    "last_success_at": "2026-12-05T19:23:03.725683+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
