@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:31:20.588229+00:00",
+  "updated_at": "2026-12-10T14:35:26.175439+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13959
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 9508
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,14 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "published_at": "2026-12-10T14:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -644,18 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "published_at": "2026-12-04T16:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -739,6 +739,14 @@
       "kind": "news",
       "source_url": "https://deepmind.google/blog/rss.xml",
       "items": [
+        {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "published_at": "2026-12-10T13:59:25+00:00",
+          "source": "Google DeepMind",
+          "source_id": "deepmind",
+          "kind": "news"
+        },
         {
           "title": "Nano Banana 3 brings precise creative control to your images",
           "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -794,18 +802,10 @@
           "source": "Google DeepMind",
           "source_id": "deepmind",
           "kind": "news"
-        },
-        {
-          "title": "Genie 4 is now available",
-          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-          "published_at": "2026-11-18T18:13:42+00:00",
-          "source": "Google DeepMind",
-          "source_id": "deepmind",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -814,6 +814,46 @@
       "kind": "tools",
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
+        {
+          "title": "0.177.0-alpha.7",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+          "published_at": "2026-12-10T11:00:49+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.177.0-alpha.6",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+          "published_at": "2026-12-10T08:48:59+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.177.0-alpha.2.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+          "published_at": "2026-12-10T05:34:54+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.177.0-alpha.5",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+          "published_at": "2026-12-10T05:22:29+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.177.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+          "published_at": "2026-12-10T02:44:29+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
         {
           "title": "0.176.0-alpha.10.1",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
@@ -837,50 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.175.0",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-          "published_at": "2026-12-09T01:56:07+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.177.0-alpha.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
-          "published_at": "2026-12-09T01:24:32+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.45",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
-          "published_at": "2026-12-09T01:13:21+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.44",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
-          "published_at": "2026-12-08T19:41:08+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.0-alpha.43",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
-          "published_at": "2026-12-08T16:52:53+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,54 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code Desktop 1.7.1-canary.20261210130838-b90ad00",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261210130838-b90ad00",
+          "published_at": "2026-12-10T13:28:25+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code Desktop 1.7.0",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0",
+          "published_at": "2026-12-10T08:49:59+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code CLI 2.10.0",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0",
+          "published_at": "2026-12-10T08:40:17+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code Desktop 1.7.0-canary.20261210074638-1597e9c",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261210074638-1597e9c",
+          "published_at": "2026-12-10T08:05:54+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code Desktop 1.7.0-canary.20261210065038-5e82490",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261210065038-5e82490",
+          "published_at": "2026-12-10T07:09:31+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code CLI 2.10.0-canary.20261210020118-25a619c",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0-canary.20261210020118-25a619c",
+          "published_at": "2026-12-10T02:17:39+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code Desktop 1.7.0-canary.20261209112601-d22f542",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209112601-d22f542",
@@ -904,58 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209092054-54e69f1",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209092054-54e69f1",
-          "published_at": "2026-12-09T09:39:59+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209090341-e0ffd17",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209090341-e0ffd17",
-          "published_at": "2026-12-09T09:24:05+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209090000-6a0e400",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209090000-6a0e400",
-          "published_at": "2026-12-09T09:20:39+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209060000-6a0e400",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209060000-6a0e400",
-          "published_at": "2026-12-09T06:20:25+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209053221-01c673b",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209053221-01c673b",
-          "published_at": "2026-12-09T05:55:05+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.0-canary.20261209053441-22052ec",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.0-canary.20261209053441-22052ec",
-          "published_at": "2026-12-09T05:54:28+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-09T23:31:20.588229+00:00",
-      "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+      "checked_at": "2026-12-10T14:35:26.175439+00:00",
+      "last_success_at": "2026-12-10T14:35:26.175439+00:00",
       "status": "ok"
     }
   ],
@@ -1047,10 +1047,10 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-09T23:31:20.588229+00:00",
+    "checked_at": "2026-12-10T14:35:26.175439+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
-    "error": "ValueError"
+    "error": "HTTPError"
   },
   "benchmark": {
     "id": "benchmark",
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-09T23:31:20.588229+00:00",
-    "last_success_at": "2026-12-09T23:31:20.588229+00:00",
+    "checked_at": "2026-12-10T14:35:26.175439+00:00",
+    "last_success_at": "2026-12-10T14:35:26.175439+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
