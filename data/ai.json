@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T01:38:24.507493+00:00",
+  "updated_at": "2026-12-12T17:00:09.509224+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13959
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 7509
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     }
   ],
@@ -654,8 +654,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -814,6 +814,14 @@
       "kind": "tools",
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
+        {
+          "title": "rust-v0.178.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+          "published_at": "2026-12-12T15:51:22+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
         {
           "title": "0.177.3",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
@@ -869,18 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
-          "published_at": "2026-12-10T17:37:29+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,14 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code Desktop 1.7.1-canary.20261212062741-2c23a7c",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261212062741-2c23a7c",
+          "published_at": "2026-12-12T06:48:04+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code Desktop 1.7.1-canary.20261211032504-482a458",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261211032504-482a458",
@@ -944,18 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code CLI 2.10.0-canary.20261210020118-25a619c",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.0-canary.20261210020118-25a619c",
-          "published_at": "2026-12-10T02:17:39+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-12T01:38:24.507493+00:00",
-      "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+      "checked_at": "2026-12-12T17:00:09.509224+00:00",
+      "last_success_at": "2026-12-12T17:00:09.509224+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-12T01:38:24.507493+00:00",
+    "checked_at": "2026-12-12T17:00:09.509224+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-12T01:38:24.507493+00:00",
-    "last_success_at": "2026-12-12T01:38:24.507493+00:00",
+    "checked_at": "2026-12-12T17:00:09.509224+00:00",
+    "last_success_at": "2026-12-12T17:00:09.509224+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
