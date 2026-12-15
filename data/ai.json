@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T10:51:10.244520+00:00",
+  "updated_at": "2026-12-15T08:45:40.352804+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13959
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 19348
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     }
   ],
@@ -590,72 +590,72 @@
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
         {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "published_at": "2026-12-14T20:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "published_at": "2026-12-14T18:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "published_at": "2026-12-14T12:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "How teams across MIXI build software with Codex",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
           "title": "Introducing GPT‑6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra",
           "published_at": "2026-12-11T19:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "published_at": "2026-12-11T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "published_at": "2026-12-10T15:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "published_at": "2026-12-10T14:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "published_at": "2026-12-10T12:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Reconstructing molecular structures with AI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "published_at": "2026-12-10T08:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "published_at": "2026-12-09T18:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "published_at": "2026-12-09T16:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -815,72 +815,72 @@
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
         {
+          "title": "0.179.0-alpha.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+          "published_at": "2026-12-15T04:11:44+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.178.0-alpha.5.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+          "published_at": "2026-12-15T03:50:10+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.178.0-alpha.5.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+          "published_at": "2026-12-14T22:20:57+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.179.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+          "published_at": "2026-12-14T22:13:53+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.178.0-alpha.7",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+          "published_at": "2026-12-14T20:15:22+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "rust-v0.180.0-alpha.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+          "published_at": "2026-12-14T19:24:01+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.178.0-alpha.6",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+          "published_at": "2026-12-14T17:41:44+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
           "title": "0.177.4",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
           "published_at": "2026-12-12T22:01:05+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.5",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
-          "published_at": "2026-12-12T20:09:29+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.4",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
-          "published_at": "2026-12-12T17:37:39+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.177.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-          "published_at": "2026-12-11T23:28:18+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "rust-v0.177.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
-          "published_at": "2026-12-11T19:32:44+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.177.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-          "published_at": "2026-12-11T05:55:21+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.176.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-          "published_at": "2026-12-11T04:48:01+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
-          "published_at": "2026-12-11T03:26:11+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,22 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code Desktop 1.7.1-canary.20261215032633-937565d",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261215032633-937565d",
+          "published_at": "2026-12-15T03:45:08+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code CLI 2.11.0-canary.20261215020250-ec0fc2a",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261215020250-ec0fc2a",
+          "published_at": "2026-12-15T02:21:11+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code CLI 2.11.0-canary.20261214061335-a6d782f",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261214061335-a6d782f",
@@ -936,26 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code CLI 2.11.0-canary.20261211020145-b2bed32",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261211020145-b2bed32",
-          "published_at": "2026-12-11T02:19:10+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261210130838-b90ad00",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261210130838-b90ad00",
-          "published_at": "2026-12-10T13:28:25+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,14 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.347",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+          "published_at": "2026-12-14T19:55:28+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.346",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
@@ -1019,18 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.335",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-          "published_at": "2026-12-03T00:17:36+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-14T10:51:10.244520+00:00",
-      "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+      "checked_at": "2026-12-15T08:45:40.352804+00:00",
+      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-14T10:51:10.244520+00:00",
+    "checked_at": "2026-12-15T08:45:40.352804+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-14T10:51:10.244520+00:00",
-    "last_success_at": "2026-12-14T10:51:10.244520+00:00",
+    "checked_at": "2026-12-15T08:45:40.352804+00:00",
+    "last_success_at": "2026-12-15T08:45:40.352804+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
