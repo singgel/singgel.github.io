@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:05:59.016308+00:00",
+  "updated_at": "2026-12-16T23:07:03.747401+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13918
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 19176
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     }
   ],
@@ -592,6 +592,14 @@
         {
           "title": "How Deutsche Telekom turns conversation into connection",
           "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
           "published_at": "2026-12-16T00:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
@@ -644,18 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "Is insurance the answer?",
-          "url": "https://openai.com/index/is-insurance-the-answer",
-          "published_at": "2026-12-14T18:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -664,6 +664,14 @@
       "kind": "news",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "items": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "published_at": "2026-12-16T16:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
         {
           "title": "A more helpful creative agent in Google Flow",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -719,18 +727,10 @@
           "source": "Google AI",
           "source_id": "google",
           "kind": "news"
-        },
-        {
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-          "published_at": "2026-12-10T16:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -739,6 +739,14 @@
       "kind": "news",
       "source_url": "https://deepmind.google/blog/rss.xml",
       "items": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "published_at": "2026-12-16T20:03:38+00:00",
+          "source": "Google DeepMind",
+          "source_id": "deepmind",
+          "kind": "news"
+        },
         {
           "title": "Advancing frontier cyber defense with Gemini Titanium",
           "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -794,18 +802,10 @@
           "source": "Google DeepMind",
           "source_id": "deepmind",
           "kind": "news"
-        },
-        {
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "published_at": "2026-12-08T14:20:38+00:00",
-          "source": "Google DeepMind",
-          "source_id": "deepmind",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -879,8 +879,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -954,8 +954,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,22 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.350",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+          "published_at": "2026-12-16T19:45:09+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
+        {
+          "title": "v2.1.349",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+          "published_at": "2026-12-16T18:15:07+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.348",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
@@ -1011,26 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.339",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-          "published_at": "2026-12-07T21:23:46+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
-        },
-        {
-          "title": "v2.1.337",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-          "published_at": "2026-12-04T19:25:32+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-16T16:05:59.016308+00:00",
-      "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+      "checked_at": "2026-12-16T23:07:03.747401+00:00",
+      "last_success_at": "2026-12-16T23:07:03.747401+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-16T16:05:59.016308+00:00",
+    "checked_at": "2026-12-16T23:07:03.747401+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-16T16:05:59.016308+00:00",
-    "last_success_at": "2026-12-16T16:05:59.016308+00:00",
+    "checked_at": "2026-12-16T23:07:03.747401+00:00",
+    "last_success_at": "2026-12-16T23:07:03.747401+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
