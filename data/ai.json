@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T08:45:40.352804+00:00",
+  "updated_at": "2026-12-16T04:24:31.723107+00:00",
   "boards": [
     {
       "id": "text",
@@ -8,191 +8,191 @@
       "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "data_url": "https://datasets-server.huggingface.co/rows?dataset=lmarena-ai%2Fleaderboard-dataset&config=text_style_control&split=latest&offset=0&length=100",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "published_at": "2026-11-22",
+      "published_at": "2026-12-15",
       "entries": [
         {
           "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "organization": "google",
-          "score": 1526.5,
-          "lower": 1516.9,
-          "upper": 1536.2,
-          "votes": 4255
+          "model": "GPT-6.3 Astra (Max)",
+          "organization": "openai",
+          "score": 1549.2,
+          "lower": 1534.5,
+          "upper": 1563.8,
+          "votes": 2096
         },
         {
           "rank": 2,
-          "model": "Gemini 4 Argon (High)",
+          "model": "Gemini 4 Carbon (High)",
           "organization": "google",
-          "score": 1519.8,
-          "lower": 1514.8,
-          "upper": 1524.8,
-          "votes": 28856
+          "score": 1528.0,
+          "lower": 1521.3,
+          "upper": 1534.7,
+          "votes": 11605
         },
         {
           "rank": 3,
-          "model": "Gemini 4 Neon (High)",
+          "model": "Gemini 4 Argon (High)",
           "organization": "google",
-          "score": 1512.2,
-          "lower": 1503.8,
-          "upper": 1520.7,
-          "votes": 5611
+          "score": 1522.7,
+          "lower": 1518.2,
+          "upper": 1527.2,
+          "votes": 44618
         },
         {
           "rank": 4,
           "model": "Muse Wonder (Max)",
           "organization": "meta",
-          "score": 1511.9,
-          "lower": 1506.2,
-          "upper": 1517.6,
-          "votes": 17102
+          "score": 1512.8,
+          "lower": 1507.6,
+          "upper": 1518.0,
+          "votes": 24233
         },
         {
           "rank": 5,
-          "model": "Claude Opus 5.5 (High)",
-          "organization": "anthropic",
-          "score": 1507.0,
-          "lower": 1501.4,
-          "upper": 1512.7,
-          "votes": 18959
+          "model": "Gemini 4 Neon (xHigh)",
+          "organization": "google",
+          "score": 1511.4,
+          "lower": 1505.0,
+          "upper": 1517.8,
+          "votes": 13288
         },
         {
           "rank": 6,
-          "model": "Claude Fable 5 (High)",
+          "model": "Claude Fable 5.2 (Max)",
           "organization": "anthropic",
-          "score": 1504.1,
-          "lower": 1499.9,
-          "upper": 1508.2,
-          "votes": 45277
+          "score": 1506.6,
+          "lower": 1499.6,
+          "upper": 1513.7,
+          "votes": 10105
         },
         {
           "rank": 7,
-          "model": "Claude Opus 4.6 (High)",
+          "model": "Claude Opus 5.5 (High)",
           "organization": "anthropic",
-          "score": 1502.9,
-          "lower": 1499.6,
-          "upper": 1506.1,
-          "votes": 84109
+          "score": 1504.3,
+          "lower": 1499.1,
+          "upper": 1509.6,
+          "votes": 24035
         },
         {
           "rank": 8,
-          "model": "Claude Fable 5.2 (Max)",
+          "model": "Claude Fable 5 (High)",
           "organization": "anthropic",
-          "score": 1502.2,
-          "lower": 1493.8,
-          "upper": 1510.6,
-          "votes": 5842
+          "score": 1504.0,
+          "lower": 1499.8,
+          "upper": 1508.1,
+          "votes": 45034
         },
         {
           "rank": 9,
-          "model": "Claude Fable 5.1 (Max)",
+          "model": "Claude Opus 4.6 (High)",
           "organization": "anthropic",
-          "score": 1502.1,
-          "lower": 1496.8,
-          "upper": 1507.4,
-          "votes": 22920
+          "score": 1502.8,
+          "lower": 1499.6,
+          "upper": 1506.1,
+          "votes": 83797
         },
         {
           "rank": 10,
           "model": "Claude Opus 4.7 (High)",
           "organization": "anthropic",
-          "score": 1501.2,
-          "lower": 1497.4,
+          "score": 1501.1,
+          "lower": 1497.3,
           "upper": 1504.9,
-          "votes": 64030
+          "votes": 63776
         },
         {
           "rank": 11,
-          "model": "Gemini 3.8 Flash (High)",
-          "organization": "google",
-          "score": 1498.0,
-          "lower": 1494.0,
-          "upper": 1502.0,
-          "votes": 76031
+          "model": "Claude Fable 5.1 (Max)",
+          "organization": "anthropic",
+          "score": 1500.3,
+          "lower": 1495.3,
+          "upper": 1505.3,
+          "votes": 26964
         },
         {
           "rank": 12,
           "model": "Muse Spark 1.3 (Max)",
           "organization": "meta",
-          "score": 1497.8,
-          "lower": 1493.0,
-          "upper": 1502.6,
-          "votes": 31093
+          "score": 1497.3,
+          "lower": 1492.8,
+          "upper": 1501.9,
+          "votes": 38222
         },
         {
           "rank": 13,
           "model": "Claude Opus 4.6",
           "organization": "anthropic",
-          "score": 1496.5,
-          "lower": 1493.3,
-          "upper": 1499.7,
-          "votes": 88895
+          "score": 1496.3,
+          "lower": 1493.2,
+          "upper": 1499.5,
+          "votes": 88565
         },
         {
           "rank": 14,
-          "model": "Claude Opus 4.7",
-          "organization": "anthropic",
-          "score": 1494.0,
-          "lower": 1490.3,
-          "upper": 1497.8,
-          "votes": 65114
+          "model": "Gemini 3.8 Flash (High)",
+          "organization": "google",
+          "score": 1496.3,
+          "lower": 1492.6,
+          "upper": 1500.1,
+          "votes": 104374
         },
         {
           "rank": 15,
-          "model": "Muse Spark 1.2 (xHigh)",
-          "organization": "meta",
-          "score": 1492.8,
-          "lower": 1487.3,
-          "upper": 1498.2,
-          "votes": 18973
+          "model": "Gemini 4 Hydrogen (xHigh)",
+          "organization": "google",
+          "score": 1494.9,
+          "lower": 1488.6,
+          "upper": 1501.3,
+          "votes": 12415
         },
         {
           "rank": 16,
-          "model": "Muse Spark 1.1",
+          "model": "Muse Spark 1.2 (xHigh)",
           "organization": "meta",
-          "score": 1491.2,
-          "lower": 1487.1,
-          "upper": 1495.4,
-          "votes": 45294
+          "score": 1494.0,
+          "lower": 1488.9,
+          "upper": 1499.1,
+          "votes": 24280
         },
         {
           "rank": 17,
-          "model": "Gemini 4 Hydrogen (High)",
-          "organization": "google",
-          "score": 1490.1,
-          "lower": 1481.2,
-          "upper": 1499.1,
-          "votes": 4737
+          "model": "Claude Opus 4.7",
+          "organization": "anthropic",
+          "score": 1493.9,
+          "lower": 1490.1,
+          "upper": 1497.7,
+          "votes": 64867
         },
         {
           "rank": 18,
-          "model": "Gemini 3.7 Flash (High)",
-          "organization": "google",
-          "score": 1489.7,
-          "lower": 1485.0,
-          "upper": 1494.4,
-          "votes": 33059
+          "model": "Muse Spark 1.1",
+          "organization": "meta",
+          "score": 1491.3,
+          "lower": 1487.1,
+          "upper": 1495.4,
+          "votes": 45065
         },
         {
           "rank": 19,
-          "model": "Claude Opus 5 (High)",
-          "organization": "anthropic",
-          "score": 1489.7,
-          "lower": 1486.0,
-          "upper": 1493.3,
-          "votes": 73350
+          "model": "Gemini 3.7 Flash (High)",
+          "organization": "google",
+          "score": 1490.2,
+          "lower": 1485.5,
+          "upper": 1494.9,
+          "votes": 32832
         },
         {
           "rank": 20,
           "model": "Muse Spark",
           "organization": "meta",
-          "score": 1489.4,
-          "lower": 1483.7,
-          "upper": 1495.2,
-          "votes": 13959
+          "score": 1489.8,
+          "lower": 1484.0,
+          "upper": 1495.6,
+          "votes": 13918
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -201,191 +201,191 @@
       "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "data_url": "https://datasets-server.huggingface.co/rows?dataset=lmarena-ai%2Fleaderboard-dataset&config=webdev&split=latest&offset=0&length=100",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "published_at": "2026-12-13",
+      "published_at": "2026-12-15",
       "entries": [
         {
           "rank": 1,
           "model": "GPT-6.3 Astra (Max)",
           "organization": "openai",
-          "score": 1951.3,
-          "lower": 1929.5,
-          "upper": 1973.1,
-          "votes": 1576
+          "score": 1949.0,
+          "lower": 1928.3,
+          "upper": 1969.7,
+          "votes": 1727
         },
         {
           "rank": 2,
           "model": "Claude Opus 5.5 (Max)",
           "organization": "anthropic",
-          "score": 1817.7,
-          "lower": 1808.0,
-          "upper": 1827.4,
-          "votes": 6292
+          "score": 1817.6,
+          "lower": 1807.9,
+          "upper": 1827.2,
+          "votes": 6333
         },
         {
           "rank": 3,
           "model": "Claude Fable 5.2 (xHigh)",
           "organization": "anthropic",
           "score": 1816.7,
-          "lower": 1804.1,
-          "upper": 1829.3,
-          "votes": 3259
+          "lower": 1804.2,
+          "upper": 1829.1,
+          "votes": 3333
         },
         {
           "rank": 4,
           "model": "GPT-6.2 Astra (Max)",
           "organization": "openai",
-          "score": 1774.0,
-          "lower": 1763.0,
-          "upper": 1785.0,
-          "votes": 4001
+          "score": 1776.3,
+          "lower": 1765.4,
+          "upper": 1787.2,
+          "votes": 4094
         },
         {
           "rank": 5,
           "model": "Claude Sonnet 5.5 (xHigh)",
           "organization": "anthropic",
-          "score": 1771.0,
+          "score": 1770.9,
           "lower": 1762.6,
-          "upper": 1779.4,
-          "votes": 8432
+          "upper": 1779.3,
+          "votes": 8426
         },
         {
           "rank": 6,
           "model": "GPT-6 Astra (Max)",
           "organization": "openai",
-          "score": 1765.2,
-          "lower": 1757.7,
-          "upper": 1772.8,
-          "votes": 10981
+          "score": 1765.7,
+          "lower": 1758.1,
+          "upper": 1773.2,
+          "votes": 11005
         },
         {
           "rank": 7,
           "model": "Gemini 4 Carbon (High)",
           "organization": "google",
-          "score": 1759.2,
-          "lower": 1748.9,
-          "upper": 1769.4,
-          "votes": 4719
+          "score": 1758.4,
+          "lower": 1748.2,
+          "upper": 1768.5,
+          "votes": 4819
         },
         {
           "rank": 8,
           "model": "Gemini 4 Neon (xHigh)",
           "organization": "google",
-          "score": 1757.0,
-          "lower": 1747.0,
-          "upper": 1767.0,
-          "votes": 4572
+          "score": 1758.4,
+          "lower": 1748.5,
+          "upper": 1768.2,
+          "votes": 4673
         },
         {
           "rank": 9,
           "model": "GPT-6.2 Sol (Max)",
           "organization": "openai",
-          "score": 1753.9,
-          "lower": 1742.9,
-          "upper": 1764.9,
-          "votes": 4016
+          "score": 1755.1,
+          "lower": 1744.2,
+          "upper": 1766.0,
+          "votes": 4088
         },
         {
           "rank": 10,
           "model": "GPT-6.1 Sol (Max)",
           "organization": "openai",
-          "score": 1749.1,
-          "lower": 1740.7,
-          "upper": 1757.4,
-          "votes": 8041
+          "score": 1749.9,
+          "lower": 1741.6,
+          "upper": 1758.2,
+          "votes": 8080
         },
         {
           "rank": 11,
           "model": "Claude Fable 5.1 (Max)",
           "organization": "anthropic",
-          "score": 1742.8,
-          "lower": 1735.6,
-          "upper": 1749.9,
-          "votes": 12024
+          "score": 1743.0,
+          "lower": 1735.9,
+          "upper": 1750.1,
+          "votes": 12012
         },
         {
           "rank": 12,
           "model": "Qwen4-Max (xHigh)",
           "organization": "alibaba",
-          "score": 1740.8,
-          "lower": 1728.1,
-          "upper": 1753.6,
-          "votes": 2669
+          "score": 1739.2,
+          "lower": 1726.7,
+          "upper": 1751.7,
+          "votes": 2773
         },
         {
           "rank": 13,
-          "model": "MiniMax-M4",
-          "organization": "minimax",
-          "score": 1732.8,
-          "lower": 1720.0,
-          "upper": 1745.6,
-          "votes": 2589
+          "model": "MAI-Code-2.1",
+          "organization": "microsoft-ai",
+          "score": 1737.4,
+          "lower": 1713.0,
+          "upper": 1761.9,
+          "votes": 688
         },
         {
           "rank": 14,
-          "model": "MAI-Code-2.1",
-          "organization": "microsoft-ai",
-          "score": 1726.5,
-          "lower": 1701.6,
-          "upper": 1751.4,
-          "votes": 645
+          "model": "MiniMax-M4",
+          "organization": "minimax",
+          "score": 1731.6,
+          "lower": 1719.0,
+          "upper": 1744.2,
+          "votes": 2668
         },
         {
           "rank": 15,
           "model": "Muse Wonder Full (Max)",
           "organization": "meta",
-          "score": 1722.2,
-          "lower": 1707.7,
-          "upper": 1736.7,
-          "votes": 2026
+          "score": 1721.7,
+          "lower": 1707.2,
+          "upper": 1736.3,
+          "votes": 1998
         },
         {
           "rank": 16,
           "model": "Claude Sonnet 5.5 (High)",
           "organization": "anthropic",
-          "score": 1711.0,
-          "lower": 1703.7,
-          "upper": 1718.4,
-          "votes": 10499
+          "score": 1710.9,
+          "lower": 1703.6,
+          "upper": 1718.3,
+          "votes": 10490
         },
         {
           "rank": 17,
-          "model": "Gemini 4 Hydrogen (xHigh)",
-          "organization": "google",
-          "score": 1701.5,
-          "lower": 1691.2,
-          "upper": 1711.8,
-          "votes": 4144
+          "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+          "organization": "deepseek",
+          "score": 1709.6,
+          "lower": 1690.2,
+          "upper": 1729.0,
+          "votes": 1146
         },
         {
           "rank": 18,
-          "model": "GLM-5.4 (Max)",
-          "organization": "zai",
-          "score": 1692.7,
-          "lower": 1681.7,
-          "upper": 1703.6,
-          "votes": 3351
+          "model": "Gemini 4 Hydrogen (xHigh)",
+          "organization": "google",
+          "score": 1700.5,
+          "lower": 1690.3,
+          "upper": 1710.7,
+          "votes": 4222
         },
         {
           "rank": 19,
           "model": "GPT-6.1 Terra (Max)",
           "organization": "openai",
-          "score": 1692.3,
-          "lower": 1683.9,
+          "score": 1692.4,
+          "lower": 1684.0,
           "upper": 1700.8,
-          "votes": 7052
+          "votes": 7116
         },
         {
           "rank": 20,
           "model": "Claude Opus 5 (Max)",
           "organization": "anthropic",
-          "score": 1692.1,
-          "lower": 1686.0,
-          "upper": 1698.2,
-          "votes": 19348
+          "score": 1692.0,
+          "lower": 1685.9,
+          "upper": 1698.1,
+          "votes": 19176
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,38 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "published_at": "2026-12-15T08:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "published_at": "2026-12-15T06:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
           "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -620,42 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "How teams across MIXI build software with Codex",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-          "published_at": "2026-12-14T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "published_at": "2026-12-11T19:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -664,6 +664,38 @@
       "kind": "news",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "items": [
+        {
+          "title": "A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "published_at": "2026-12-15T17:30:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
+        {
+          "title": "How scientists really use AI, according to new data",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "published_at": "2026-12-15T15:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
+        {
+          "title": "3 things we learned from 60 million AI interactions",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "published_at": "2026-12-15T14:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
         {
           "title": "New updates to SynthID Detector",
           "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -695,42 +727,10 @@
           "source": "Google AI",
           "source_id": "google",
           "kind": "news"
-        },
-        {
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "published_at": "2026-12-09T22:30:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
-        },
-        {
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-          "published_at": "2026-12-09T17:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
-        },
-        {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "published_at": "2026-12-08T17:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
-        },
-        {
-          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "published_at": "2026-12-08T17:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -739,6 +739,30 @@
       "kind": "news",
       "source_url": "https://deepmind.google/blog/rss.xml",
       "items": [
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "published_at": "2026-12-15T18:01:30+00:00",
+          "source": "Google DeepMind",
+          "source_id": "deepmind",
+          "kind": "news"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "published_at": "2026-12-15T17:53:30+00:00",
+          "source": "Google DeepMind",
+          "source_id": "deepmind",
+          "kind": "news"
+        },
+        {
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "published_at": "2026-12-15T09:55:26+00:00",
+          "source": "Google DeepMind",
+          "source_id": "deepmind",
+          "kind": "news"
+        },
         {
           "title": "Easing power grid congestion",
           "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -778,34 +802,10 @@
           "source": "Google DeepMind",
           "source_id": "deepmind",
           "kind": "news"
-        },
-        {
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-          "published_at": "2026-12-01T16:58:29+00:00",
-          "source": "Google DeepMind",
-          "source_id": "deepmind",
-          "kind": "news"
-        },
-        {
-          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "published_at": "2026-11-24T13:07:53+00:00",
-          "source": "Google DeepMind",
-          "source_id": "deepmind",
-          "kind": "news"
-        },
-        {
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "published_at": "2026-11-23T16:59:40+00:00",
-          "source": "Google DeepMind",
-          "source_id": "deepmind",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -814,6 +814,38 @@
       "kind": "tools",
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
+        {
+          "title": "rust-v0.180.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+          "published_at": "2026-12-16T03:22:15+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.179.0-alpha.5",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+          "published_at": "2026-12-16T02:31:46+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.178.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+          "published_at": "2026-12-15T22:15:36+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.179.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+          "published_at": "2026-12-15T16:46:57+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
         {
           "title": "0.179.0-alpha.3",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
@@ -826,14 +858,6 @@
           "title": "0.178.0-alpha.5.2",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
           "published_at": "2026-12-15T03:50:10+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.5.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
-          "published_at": "2026-12-14T22:20:57+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
@@ -853,34 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "rust-v0.180.0-alpha.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
-          "published_at": "2026-12-14T19:24:01+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.178.0-alpha.6",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
-          "published_at": "2026-12-14T17:41:44+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.177.4",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-          "published_at": "2026-12-12T22:01:05+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -890,72 +890,72 @@
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
         {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261215032633-937565d",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261215032633-937565d",
-          "published_at": "2026-12-15T03:45:08+00:00",
+          "title": "Kimi Code Desktop 1.8.0-canary.20261216032428-15a2e05",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261216032428-15a2e05",
+          "published_at": "2026-12-16T03:46:33+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code CLI 2.11.0-canary.20261215020250-ec0fc2a",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261215020250-ec0fc2a",
-          "published_at": "2026-12-15T02:21:11+00:00",
+          "title": "Kimi Code Desktop 1.7.1",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1",
+          "published_at": "2026-12-15T14:50:33+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code CLI 2.11.0-canary.20261214061335-a6d782f",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261214061335-a6d782f",
-          "published_at": "2026-12-14T06:59:16+00:00",
+          "title": "Kimi Code Desktop 1.7.1-canary.20261215142108-a0315bc",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261215142108-a0315bc",
+          "published_at": "2026-12-15T14:40:11+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261214032530-02c538c",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261214032530-02c538c",
-          "published_at": "2026-12-14T03:43:25+00:00",
+          "title": "Kimi Code CLI 2.10.1",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.10.1",
+          "published_at": "2026-12-15T14:38:47+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code CLI 2.11.0-canary.20261214020135-e793797",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261214020135-e793797",
-          "published_at": "2026-12-14T02:18:19+00:00",
+          "title": "Kimi Code Desktop 1.7.1-canary.20261215135145-b8303b0",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261215135145-b8303b0",
+          "published_at": "2026-12-15T14:13:24+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261213032516-2c23a7c",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261213032516-2c23a7c",
-          "published_at": "2026-12-13T03:46:08+00:00",
+          "title": "Kimi Code Desktop 1.8.0-canary.20261215134607-8480a91",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134607-8480a91",
+          "published_at": "2026-12-15T14:08:04+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261212062741-2c23a7c",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261212062741-2c23a7c",
-          "published_at": "2026-12-12T06:48:04+00:00",
+          "title": "Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134214-3518469",
+          "published_at": "2026-12-15T13:59:03+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         },
         {
-          "title": "Kimi Code Desktop 1.7.1-canary.20261211032504-482a458",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.7.1-canary.20261211032504-482a458",
-          "published_at": "2026-12-11T03:42:59+00:00",
+          "title": "Kimi Code Desktop 1.8.0-canary.20261215131845-ad556ae",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215131845-ad556ae",
+          "published_at": "2026-12-15T13:40:20+00:00",
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,14 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.348",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "published_at": "2026-12-15T20:07:02+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.347",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -1019,18 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.336",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-          "published_at": "2026-12-03T20:16:11+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-15T08:45:40.352804+00:00",
-      "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+      "checked_at": "2026-12-16T04:24:31.723107+00:00",
+      "last_success_at": "2026-12-16T04:24:31.723107+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-15T08:45:40.352804+00:00",
+    "checked_at": "2026-12-16T04:24:31.723107+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-15T08:45:40.352804+00:00",
-    "last_success_at": "2026-12-15T08:45:40.352804+00:00",
+    "checked_at": "2026-12-16T04:24:31.723107+00:00",
+    "last_success_at": "2026-12-16T04:24:31.723107+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
