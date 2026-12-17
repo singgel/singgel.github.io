@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T10:07:37.444738+00:00",
+  "updated_at": "2026-12-17T16:41:58.178077+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13918
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 19176
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     }
   ],
@@ -654,8 +654,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -664,6 +664,14 @@
       "kind": "news",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "items": [
+        {
+          "title": "What artists taught us about creative tools in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "published_at": "2026-12-17T14:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
         {
           "title": "Advancing frontier cyber defense with Gemini Titanium",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -719,18 +727,10 @@
           "source": "Google AI",
           "source_id": "google",
           "kind": "news"
-        },
-        {
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "published_at": "2026-12-10T17:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -879,8 +879,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,22 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code CLI 2.11.0-canary.20261217124309-de52104",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0-canary.20261217124309-de52104",
+          "published_at": "2026-12-17T13:00:19+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code Desktop 1.8.0-canary.20261217103422-942eaa9",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217103422-942eaa9",
+          "published_at": "2026-12-17T11:07:06+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code Desktop 1.8.0-canary.20261217071702-a21ce63",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261217071702-a21ce63",
@@ -936,26 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.8.0-canary.20261215134607-8480a91",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134607-8480a91",
-          "published_at": "2026-12-15T14:08:04+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.8.0-canary.20261215134214-3518469",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.0-canary.20261215134214-3518469",
-          "published_at": "2026-12-15T13:59:03+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T10:07:37.444738+00:00",
-      "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+      "checked_at": "2026-12-17T16:41:58.178077+00:00",
+      "last_success_at": "2026-12-17T16:41:58.178077+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-17T10:07:37.444738+00:00",
+    "checked_at": "2026-12-17T16:41:58.178077+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-17T10:07:37.444738+00:00",
-    "last_success_at": "2026-12-17T10:07:37.444738+00:00",
+    "checked_at": "2026-12-17T16:41:58.178077+00:00",
+    "last_success_at": "2026-12-17T16:41:58.178077+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
