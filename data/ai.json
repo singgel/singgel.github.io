@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:20:21.692210+00:00",
+  "updated_at": "2026-12-18T00:48:16.021999+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13918
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 19176
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     }
   ],
@@ -622,16 +622,16 @@
           "kind": "news"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "published_at": "2026-12-15T18:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
         },
         {
-          "title": "Dynamic Weird Machine Programming",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "published_at": "2026-12-15T18:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
@@ -654,8 +654,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -815,9 +815,17 @@
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
         {
-          "title": "rust-v0.179.0",
+          "title": "0.179.0",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-          "published_at": "2026-12-17T21:04:26+00:00",
+          "published_at": "2026-12-17T22:54:28+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.180.0-alpha.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+          "published_at": "2026-12-17T21:45:47+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
@@ -826,14 +834,6 @@
           "title": "0.179.0-alpha.5.2",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
           "published_at": "2026-12-17T19:47:51+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "rust-v0.180.0-alpha.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-          "published_at": "2026-12-17T17:53:51+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
@@ -879,8 +879,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -954,8 +954,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-17T21:20:21.692210+00:00",
-      "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+      "checked_at": "2026-12-18T00:48:16.021999+00:00",
+      "last_success_at": "2026-12-18T00:48:16.021999+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-17T21:20:21.692210+00:00",
+    "checked_at": "2026-12-18T00:48:16.021999+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-17T21:20:21.692210+00:00",
-    "last_success_at": "2026-12-17T21:20:21.692210+00:00",
+    "checked_at": "2026-12-18T00:48:16.021999+00:00",
+    "last_success_at": "2026-12-18T00:48:16.021999+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
