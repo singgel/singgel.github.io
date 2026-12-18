@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T19:01:10.927595+00:00",
+  "updated_at": "2026-12-18T22:52:54.854146+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 13918
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 19176
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19202
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,14 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "How we built Intelligent UI in ChatGPT",
           "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -601,6 +609,14 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "url": "https://openai.com/index/introducing-gpt-live-1-2",
           "published_at": "2026-12-18T08:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "published_at": "2026-12-18T00:00:00+00:00",
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
@@ -636,26 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "published_at": "2026-12-16T00:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "published_at": "2026-12-15T18:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -664,6 +664,14 @@
       "kind": "news",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "items": [
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "source": "Google AI",
+          "source_id": "google",
+          "kind": "news"
+        },
         {
           "title": "Introducing EmbeddingGemma for Biomedicine",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -719,18 +727,10 @@
           "source": "Google AI",
           "source_id": "google",
           "kind": "news"
-        },
-        {
-          "title": "3 things we learned from 60 million AI interactions",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-          "published_at": "2026-12-15T14:00:00+00:00",
-          "source": "Google AI",
-          "source_id": "google",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -815,9 +815,17 @@
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
         {
-          "title": "rust-v0.180.0-alpha.8",
+          "title": "rust-v0.180.0-alpha.9",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+          "published_at": "2026-12-18T22:34:06+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.180.0-alpha.8",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-          "published_at": "2026-12-18T17:57:32+00:00",
+          "published_at": "2026-12-18T22:23:08+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
@@ -869,18 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.179.0-alpha.5.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
-          "published_at": "2026-12-17T19:47:51+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -954,8 +954,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,14 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.353",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+          "published_at": "2026-12-18T20:34:55+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.352",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -1019,18 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.345",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-          "published_at": "2026-12-10T22:04:55+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-18T19:01:10.927595+00:00",
-      "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+      "checked_at": "2026-12-18T22:52:54.854146+00:00",
+      "last_success_at": "2026-12-18T22:52:54.854146+00:00",
       "status": "ok"
     }
   ],
@@ -1047,10 +1047,10 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-18T19:01:10.927595+00:00",
+    "checked_at": "2026-12-18T22:52:54.854146+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
-    "error": "HTTPError"
+    "error": "ValueError"
   },
   "benchmark": {
     "id": "benchmark",
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-18T19:01:10.927595+00:00",
-    "last_success_at": "2026-12-18T19:01:10.927595+00:00",
+    "checked_at": "2026-12-18T22:52:54.854146+00:00",
+    "last_success_at": "2026-12-18T22:52:54.854146+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
