@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:57:37.996983+00:00",
+  "updated_at": "2026-12-22T22:09:49.461954+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 32798
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -384,8 +384,8 @@
           "votes": 4667
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 19032
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     }
   ],
@@ -589,6 +589,22 @@
       "kind": "news",
       "source_url": "https://openai.com/news/rss.xml",
       "items": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "2026-12-22T19:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "2026-12-22T12:00:00+00:00",
+          "source": "OpenAI",
+          "source_id": "openai",
+          "kind": "news"
+        },
         {
           "title": "Opening an OpenAI Office in Canada",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -636,26 +652,10 @@
           "source": "OpenAI",
           "source_id": "openai",
           "kind": "news"
-        },
-        {
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "published_at": "2026-12-18T11:30:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
-        },
-        {
-          "title": "How we built Intelligent UI in ChatGPT",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "source": "OpenAI",
-          "source_id": "openai",
-          "kind": "news"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -815,9 +815,33 @@
       "source_url": "https://github.com/openai/codex/releases.atom",
       "items": [
         {
-          "title": "rust-v0.180.0-alpha.28",
+          "title": "rust-v0.181.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+          "published_at": "2026-12-22T21:16:53+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.181.0-alpha.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+          "published_at": "2026-12-22T20:55:56+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.180.0-alpha.29",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29",
+          "published_at": "2026-12-22T19:37:52+00:00",
+          "source": "Codex",
+          "source_id": "codex",
+          "kind": "tools"
+        },
+        {
+          "title": "0.180.0-alpha.28",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28",
-          "published_at": "2026-12-22T15:30:20+00:00",
+          "published_at": "2026-12-22T17:54:17+00:00",
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
@@ -853,34 +877,10 @@
           "source": "Codex",
           "source_id": "codex",
           "kind": "tools"
-        },
-        {
-          "title": "0.180.0-alpha.23",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
-          "published_at": "2026-12-22T07:26:42+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.180.0-alpha.22",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
-          "published_at": "2026-12-22T05:18:53+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
-        },
-        {
-          "title": "0.180.0-alpha.21",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
-          "published_at": "2026-12-22T03:51:01+00:00",
-          "source": "Codex",
-          "source_id": "codex",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -954,8 +954,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     },
     {
@@ -964,6 +964,14 @@
       "kind": "tools",
       "source_url": "https://github.com/anthropics/claude-code/releases.atom",
       "items": [
+        {
+          "title": "v2.1.356",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+          "published_at": "2026-12-22T18:45:18+00:00",
+          "source": "Claude Code",
+          "source_id": "claude",
+          "kind": "tools"
+        },
         {
           "title": "v2.1.355",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
@@ -1019,18 +1027,10 @@
           "source": "Claude Code",
           "source_id": "claude",
           "kind": "tools"
-        },
-        {
-          "title": "v2.1.348",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-          "published_at": "2026-12-15T20:07:02+00:00",
-          "source": "Claude Code",
-          "source_id": "claude",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-22T16:57:37.996983+00:00",
-      "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+      "checked_at": "2026-12-22T22:09:49.461954+00:00",
+      "last_success_at": "2026-12-22T22:09:49.461954+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-22T16:57:37.996983+00:00",
+    "checked_at": "2026-12-22T22:09:49.461954+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-22T16:57:37.996983+00:00",
-    "last_success_at": "2026-12-22T16:57:37.996983+00:00",
+    "checked_at": "2026-12-22T22:09:49.461954+00:00",
+    "last_success_at": "2026-12-22T22:09:49.461954+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
