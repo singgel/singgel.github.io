@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:57:07.543424+00:00",
+  "updated_at": "2026-12-30T09:32:40.485497+00:00",
   "boards": [
     {
       "id": "text",
@@ -191,8 +191,8 @@
           "votes": 4610
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -201,191 +201,191 @@
       "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "data_url": "https://datasets-server.huggingface.co/rows?dataset=lmarena-ai%2Fleaderboard-dataset&config=webdev&split=latest&offset=0&length=100",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "published_at": "2026-12-28",
+      "published_at": "2026-12-29",
       "entries": [
         {
           "rank": 1,
           "model": "GPT-6.3 Astra (Max)",
           "organization": "openai",
-          "score": 1936.1,
-          "lower": 1918.1,
-          "upper": 1954.1,
-          "votes": 2265
+          "score": 1932.9,
+          "lower": 1915.0,
+          "upper": 1950.8,
+          "votes": 2279
         },
         {
           "rank": 2,
-          "model": "Claude Opus 5.6 (High)",
+          "model": "Claude Opus 5.6 (Max)",
           "organization": "anthropic",
-          "score": 1861.2,
-          "lower": 1843.8,
-          "upper": 1878.6,
-          "votes": 2070
+          "score": 1913.8,
+          "lower": 1893.5,
+          "upper": 1934.1,
+          "votes": 1844
         },
         {
           "rank": 3,
-          "model": "Claude Opus 5.5 (Max)",
+          "model": "Claude Opus 5.6 (High)",
           "organization": "anthropic",
-          "score": 1820.5,
-          "lower": 1811.3,
-          "upper": 1829.7,
-          "votes": 7073
+          "score": 1862.2,
+          "lower": 1845.1,
+          "upper": 1879.3,
+          "votes": 2170
         },
         {
           "rank": 4,
-          "model": "Claude Fable 5.2 (xHigh)",
+          "model": "Claude Opus 5.5 (Max)",
           "organization": "anthropic",
-          "score": 1815.9,
-          "lower": 1804.5,
-          "upper": 1827.2,
-          "votes": 4026
+          "score": 1820.8,
+          "lower": 1811.6,
+          "upper": 1830.0,
+          "votes": 7148
         },
         {
           "rank": 5,
+          "model": "Claude Fable 5.2 (xHigh)",
+          "organization": "anthropic",
+          "score": 1815.7,
+          "lower": 1804.4,
+          "upper": 1827.0,
+          "votes": 4090
+        },
+        {
+          "rank": 6,
           "model": "GPT-6.2 Astra (Max)",
           "organization": "openai",
           "score": 1778.4,
           "lower": 1768.0,
           "upper": 1788.8,
-          "votes": 4558
-        },
-        {
-          "rank": 6,
-          "model": "Kimi K3.2 Flash (Max)",
-          "organization": "moonshot",
-          "score": 1773.4,
-          "lower": 1760.2,
-          "upper": 1786.5,
-          "votes": 3204
+          "votes": 4575
         },
         {
           "rank": 7,
-          "model": "Claude Sonnet 5.5 (xHigh)",
-          "organization": "anthropic",
-          "score": 1769.6,
-          "lower": 1761.6,
-          "upper": 1777.6,
-          "votes": 9210
+          "model": "Kimi K3.2 Flash (Max)",
+          "organization": "moonshot",
+          "score": 1771.5,
+          "lower": 1758.9,
+          "upper": 1784.1,
+          "votes": 3545
         },
         {
           "rank": 8,
-          "model": "GPT-6 Astra (Max)",
-          "organization": "openai",
-          "score": 1765.8,
-          "lower": 1758.3,
-          "upper": 1773.2,
-          "votes": 11313
+          "model": "Claude Sonnet 5.5 (xHigh)",
+          "organization": "anthropic",
+          "score": 1769.4,
+          "lower": 1761.4,
+          "upper": 1777.3,
+          "votes": 9305
         },
         {
           "rank": 9,
-          "model": "Gemini 4 Neon (xHigh)",
-          "organization": "google",
-          "score": 1760.8,
-          "lower": 1751.5,
-          "upper": 1770.0,
-          "votes": 5562
+          "model": "GPT-6 Astra (Max)",
+          "organization": "openai",
+          "score": 1765.8,
+          "lower": 1758.4,
+          "upper": 1773.3,
+          "votes": 11328
         },
         {
           "rank": 10,
-          "model": "Gemini 4 Carbon (High)",
+          "model": "Gemini 4 Neon (xHigh)",
           "organization": "google",
-          "score": 1758.7,
-          "lower": 1749.3,
-          "upper": 1768.0,
-          "votes": 5910
+          "score": 1759.9,
+          "lower": 1750.7,
+          "upper": 1769.0,
+          "votes": 5624
         },
         {
           "rank": 11,
-          "model": "GPT-6.2 Sol (Max)",
-          "organization": "openai",
-          "score": 1756.2,
-          "lower": 1745.8,
-          "upper": 1766.5,
-          "votes": 4577
+          "model": "Gemini 4 Carbon (High)",
+          "organization": "google",
+          "score": 1757.9,
+          "lower": 1748.6,
+          "upper": 1767.1,
+          "votes": 6001
         },
         {
           "rank": 12,
-          "model": "Gemini Helium (xHigh)",
-          "organization": "google",
-          "score": 1754.5,
-          "lower": 1740.7,
-          "upper": 1768.3,
-          "votes": 3092
+          "model": "GPT-6.2 Sol (Max)",
+          "organization": "openai",
+          "score": 1756.0,
+          "lower": 1745.7,
+          "upper": 1766.4,
+          "votes": 4585
         },
         {
           "rank": 13,
-          "model": "GPT-6.1 Sol (Max)",
-          "organization": "openai",
-          "score": 1750.0,
-          "lower": 1741.9,
-          "upper": 1758.0,
-          "votes": 8703
+          "model": "Gemini Helium (xHigh)",
+          "organization": "google",
+          "score": 1754.4,
+          "lower": 1740.6,
+          "upper": 1768.2,
+          "votes": 3089
         },
         {
           "rank": 14,
-          "model": "Claude Fable 5.1 (Max)",
-          "organization": "anthropic",
-          "score": 1740.9,
-          "lower": 1734.0,
-          "upper": 1747.8,
-          "votes": 12741
+          "model": "GPT-6.1 Sol (Max)",
+          "organization": "openai",
+          "score": 1750.2,
+          "lower": 1742.2,
+          "upper": 1758.2,
+          "votes": 8788
         },
         {
           "rank": 15,
           "model": "MAI-Code-2.1",
           "organization": "microsoft-ai",
-          "score": 1740.1,
-          "lower": 1723.2,
-          "upper": 1757.1,
-          "votes": 1477
+          "score": 1742.0,
+          "lower": 1725.4,
+          "upper": 1758.6,
+          "votes": 1562
         },
         {
           "rank": 16,
-          "model": "Qwen4-Max (xHigh)",
-          "organization": "alibaba",
-          "score": 1734.9,
-          "lower": 1723.9,
-          "upper": 1746.0,
-          "votes": 3586
+          "model": "Claude Fable 5.1 (Max)",
+          "organization": "anthropic",
+          "score": 1740.2,
+          "lower": 1733.3,
+          "upper": 1747.1,
+          "votes": 12821
         },
         {
           "rank": 17,
           "model": "MiniMax-M4",
           "organization": "minimax",
-          "score": 1734.8,
-          "lower": 1723.5,
-          "upper": 1746.0,
-          "votes": 3445
+          "score": 1734.6,
+          "lower": 1723.4,
+          "upper": 1745.8,
+          "votes": 3522
         },
         {
           "rank": 18,
-          "model": "Muse Wonder Full (Max)",
-          "organization": "meta",
-          "score": 1722.0,
-          "lower": 1707.4,
-          "upper": 1736.5,
-          "votes": 2015
+          "model": "Qwen4-Max (xHigh)",
+          "organization": "alibaba",
+          "score": 1733.7,
+          "lower": 1722.7,
+          "upper": 1744.7,
+          "votes": 3648
         },
         {
           "rank": 19,
-          "model": "Claude Sonnet 5.5 (High)",
-          "organization": "anthropic",
-          "score": 1710.4,
-          "lower": 1703.3,
-          "upper": 1717.5,
-          "votes": 11358
+          "model": "Muse Wonder Full (Max)",
+          "organization": "meta",
+          "score": 1721.6,
+          "lower": 1707.1,
+          "upper": 1736.1,
+          "votes": 2021
         },
         {
           "rank": 20,
-          "model": "Gemini 4 Hydrogen (xHigh)",
-          "organization": "google",
-          "score": 1697.2,
-          "lower": 1687.7,
-          "upper": 1706.6,
-          "votes": 5102
+          "model": "Claude Sonnet 5.5 (High)",
+          "organization": "anthropic",
+          "score": 1710.1,
+          "lower": 1703.1,
+          "upper": 1717.2,
+          "votes": 11469
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -577,8 +577,8 @@
           "votes": 12128
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     }
   ],
@@ -654,8 +654,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -729,8 +729,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -804,8 +804,8 @@
           "kind": "news"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -879,8 +879,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -889,6 +889,22 @@
       "kind": "tools",
       "source_url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
       "items": [
+        {
+          "title": "Kimi Code Desktop 1.9.0-canary.20261230022318-cae91a2",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261230022318-cae91a2",
+          "published_at": "2026-12-30T02:45:37+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
+        {
+          "title": "Kimi Code CLI 2.12.0-canary.20261230020442-cae91a2",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.12.0-canary.20261230020442-cae91a2",
+          "published_at": "2026-12-30T02:21:32+00:00",
+          "source": "Kimi Code",
+          "source_id": "kimi",
+          "kind": "tools"
+        },
         {
           "title": "Kimi Code Desktop 1.9.0-canary.20261229114131-0f78be8",
           "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.9.0-canary.20261229114131-0f78be8",
@@ -936,26 +952,10 @@
           "source": "Kimi Code",
           "source_id": "kimi",
           "kind": "tools"
-        },
-        {
-          "title": "Kimi Code CLI 2.12.0-canary.20261228020153-fb475a2",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.12.0-canary.20261228020153-fb475a2",
-          "published_at": "2026-12-28T02:20:04+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
-        },
-        {
-          "title": "Kimi Code Desktop 1.8.1",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.1",
-          "published_at": "2026-12-27T08:06:04+00:00",
-          "source": "Kimi Code",
-          "source_id": "kimi",
-          "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     },
     {
@@ -1029,8 +1029,8 @@
           "kind": "tools"
         }
       ],
-      "checked_at": "2026-12-30T01:57:07.543424+00:00",
-      "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+      "checked_at": "2026-12-30T09:32:40.485497+00:00",
+      "last_success_at": "2026-12-30T09:32:40.485497+00:00",
       "status": "ok"
     }
   ],
@@ -1047,7 +1047,7 @@
       }
     ],
     "coverage": "仅检查公开页面返回的近期原帖；不是完整时间线。关键词命中不代表额度已到账。",
-    "checked_at": "2026-12-30T01:57:07.543424+00:00",
+    "checked_at": "2026-12-30T09:32:40.485497+00:00",
     "last_success_at": "2026-10-20T07:03:49.295832+00:00",
     "status": "stale",
     "error": "HTTPError"
@@ -1059,8 +1059,8 @@
     "version": "4.0",
     "harness": "官方模型＋Agent配置，含不同Agent",
     "status": "ok",
-    "checked_at": "2026-12-30T01:57:07.543424+00:00",
-    "last_success_at": "2026-12-30T01:57:07.543424+00:00",
+    "checked_at": "2026-12-30T09:32:40.485497+00:00",
+    "last_success_at": "2026-12-30T09:32:40.485497+00:00",
     "source_url": "https://github.com/harbor-framework/terminal-bench/tree/main/leaderboard/submissions",
     "license_url": "https://github.com/harbor-framework/terminal-bench/blob/cac7593809b74b94cdada9b512eb85b12380aa89/LICENSE",
     "coverage": "12 selected official submissions, not a complete ranking.",
